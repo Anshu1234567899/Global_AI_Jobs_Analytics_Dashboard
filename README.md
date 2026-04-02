@@ -65,7 +65,8 @@ The goal is to extract meaningful insights about salary trends, job roles, exper
 
 ## 🤝 Connect
 - LinkedIn: https://www.linkedin.com/in/deepanshupatyal 
-- GitHub: https://your-github-link  
+- GitHub: https://github.com/Anshu1234567899/ 
+- Download the Power BI (.pbix) file to explore the interactive AI Job Market dashboard.
 
 ---
 
